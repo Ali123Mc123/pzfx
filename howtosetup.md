@@ -2,14 +2,14 @@
 
 ## :green_circle: ESX + OX INVENTORY
 
-** ox inventory/client.lua**
+**ox inventory/fxmanifest.lua**
 ```lua
 shared_script {
     '@ox_lib/init.lua',
     '@pzfx/config.lua'
 }
 ```
-** ox inventory/client.lua**
+**ox inventory/client.lua**
 *edit code*
 ```lua
 for i = 1, 5 do
